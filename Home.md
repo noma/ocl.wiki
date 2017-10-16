@@ -1,3 +1,3 @@
-Welcome to the ocl wiki!
+Wiki Index
 
 - [Building on HLRN III](build_hlrn)
